@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ecell.gcoea.ac.in/sitemap.xml
